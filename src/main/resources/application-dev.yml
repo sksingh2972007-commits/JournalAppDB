@@ -1,0 +1,19 @@
+#spring:
+#  application:
+#    name: JornalApp
+#
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/studentdb
+#    username: root
+#    password: "@Sahil123"
+#    auto-index-creation: true
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+#    show-sql: true
+#    properties:
+#      hibernate:
+#        format_sql: true
+
+

@@ -1,0 +1,33 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://sksingh2972003_db_user:<sahil@1234>@cluster0sahil.nybezip.mongodb.net/?appName=Cluster0sahil
+
+##  profiles:
+##    active:dev,prod
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: email@gmail.com
+    password : wwar kvty bxic ajbl
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  redis:
+    host: localhost
+    port: 6379
+
+
+
+#logging:
+#  level:
+#    net:
+#      engineering:
+#        journalApp: DEBUG
+
+#logging:            //for off the logging when everywhere logging is already implemented
+#  level:
+#    root: OFF
